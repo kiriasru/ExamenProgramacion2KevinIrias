@@ -1,0 +1,14 @@
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\bin\Debug\net8.0\ExamenProgramacion2KevinIrias.exe
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\bin\Debug\net8.0\ExamenProgramacion2KevinIrias.deps.json
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\bin\Debug\net8.0\ExamenProgramacion2KevinIrias.runtimeconfig.json
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\bin\Debug\net8.0\ExamenProgramacion2KevinIrias.dll
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\bin\Debug\net8.0\ExamenProgramacion2KevinIrias.pdb
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\obj\Debug\net8.0\ExamenProgramacion2KevinIrias.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\obj\Debug\net8.0\ExamenProgramacion2KevinIrias.AssemblyInfoInputs.cache
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\obj\Debug\net8.0\ExamenProgramacion2KevinIrias.AssemblyInfo.cs
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\obj\Debug\net8.0\ExamenProgramacion2KevinIrias.csproj.CoreCompileInputs.cache
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\obj\Debug\net8.0\ExamenProgramacion2KevinIrias.dll
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\obj\Debug\net8.0\refint\ExamenProgramacion2KevinIrias.dll
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\obj\Debug\net8.0\ExamenProgramacion2KevinIrias.pdb
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\obj\Debug\net8.0\ExamenProgramacion2KevinIrias.genruntimeconfig.cache
+C:\Users\kiria\OneDrive\Desktop\my-projects\ExamenProgramacion2KevinIrias\ExamenProgramacion2KevinIrias\obj\Debug\net8.0\ref\ExamenProgramacion2KevinIrias.dll
